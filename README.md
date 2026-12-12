@@ -185,6 +185,4 @@ GloVe embeddings (about 66 MB) are downloaded automatically by `gensim` on the f
 
 **Chaitali Jain**, B.Tech student, AI & Data Science
 
-## License
 
-MIT License © 2025 Chaitali Jain. See `LICENSE`.
